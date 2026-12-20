@@ -11,7 +11,7 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 | # | Ejercicio | Descripción | Código |
 | :---: | :--- | :--- | :---: |
-| 01 | Suma de dos números | Solicitar dos números enteros y mostrar su suma. | [Ver](./Bloque_01_Operadores/01_Suma_dos_numeros.cpp) |
+| 01 | Suma de dos números | Solicitar dos números enteros y mostrar su suma. | [Ver](./Bloque_01_Operadores/01_Suma_de_dos_numeros.cpp) |
 | 02 | Operaciones básicas | Mostrar suma, resta, multiplicación y división. | [Ver](./Bloque_01_Operadores/02_Operaciones_basicas.cpp) |
 | 03 | División y módulo | Mostrar el cociente y residuo de la división. | [Ver](./Bloque_01_Operadores/03_Division_y_modulo.cpp) |
 | 04 | Promedio de notas | Ingresar cuatro notas y calcular el promedio final. | [Ver](./Bloque_01_Operadores/04_promedio_notas.cpp) |
