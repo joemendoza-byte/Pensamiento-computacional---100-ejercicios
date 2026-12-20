@@ -8,3 +8,4 @@ int main() {
   cout<<"Cociente: "<<cociente<<endl<<"Residuo: "<<residuo;
   return 0;
   }
+
