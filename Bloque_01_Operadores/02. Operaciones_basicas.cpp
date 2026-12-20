@@ -6,11 +6,15 @@ int main(){
   sum=a+b;
   rest=a-b;
   multi=a*b;
-  div=a/b;
+
 cout<<"suma="<<sum<<endl;
 cout<<"resta="<<rest<<endl;
 cout<<"multiplicacion="<<multi<<endl;
-cout<<"division="<<div;
+if(b!=0){
+    div=a/b;
+    cout<<"division="<<div;
+  }else{
+    cout<<"No se puede dividir entre cero";
+  }
 return 0;
 }
-
