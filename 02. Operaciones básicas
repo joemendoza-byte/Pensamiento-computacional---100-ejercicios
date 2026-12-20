@@ -13,3 +13,4 @@ cout<<"multiplicacion="<<mukti<<endl;
 cout<<"division="<<div;
 return 0;
 }
+
