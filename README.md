@@ -11,9 +11,9 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 | # | Ejercicio | Descripción | Código |
 | :---: | :--- | :--- | :---: |
-| 01 | Suma de dos números | Solicitar dos números enteros y mostrar su suma. | [Ver](./Bloque_01_Operadores/01_suma_dos_numeros.cpp) |
-| 02 | Operaciones básicas | Mostrar suma, resta, multiplicación y división. | [Ver](./Bloque_01_Operadores/02_operaciones_basicas.cpp) |
-| 03 | División y módulo | Mostrar el cociente y residuo de la división. | [Ver](./Bloque_01_Operadores/03_division_modulo.cpp) |
+| 01 | Suma de dos números | Solicitar dos números enteros y mostrar su suma. | [Ver](./Bloque_01_Operadores/01_Suma_dos_numeros.cpp) |
+| 02 | Operaciones básicas | Mostrar suma, resta, multiplicación y división. | [Ver](./Bloque_01_Operadores/02_Operaciones_basicas.cpp) |
+| 03 | División y módulo | Mostrar el cociente y residuo de la división. | [Ver](./Bloque_01_Operadores/03_Division_y_modulo.cpp) |
 | 04 | Promedio de notas | Ingresar cuatro notas y calcular el promedio final. | [Ver](./Bloque_01_Operadores/04_promedio_notas.cpp) |
 | 05 | Conversor de temperatura | Convertir grados Celsius a Fahrenheit y Kelvin. | [Ver](./Bloque_01_Operadores/05_conversor_temperatura.cpp) |
 | 06 | Área de un triángulo | Calcular el área a partir de su base y altura. | [Ver](./Bloque_01_Operadores/06_area_triangulo.cpp) |
