@@ -6,7 +6,7 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 ## Nivel básico
 
-### Bloque 1: BLOQUE 1. Operaciones aritméticas y operadores (Ejercicios 1-10)
+### Bloque 1: Operaciones aritméticas y operadores (Ejercicios 1-10)
 
 
 | # | Ejercicio | Descripción | Código |
