@@ -9,7 +9,7 @@ int main(){
   div=a/b;
 cout<<"suma="<<sum<<endl;
 cout<<"resta="<<rest<<endl;
-cout<<"multiplicacion="<<mukti<<endl;
+cout<<"multiplicacion="<<multi<<endl;
 cout<<"division="<<div;
 return 0;
 }
