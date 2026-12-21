@@ -41,7 +41,7 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 | # | Ejercicio | Descripción | Código |
 | :---: | :--- | :--- | :---: |
-| 21 | Números del 1 al 100 | Mostrar todos los números entre 1 y 100. | [Ver](./Bloque_03_Repetitivas/21_Numeros_1_al_100.cpp) |
+| 21 | Números del 1 al 100 | Mostrar todos los números comprendidos entre 1 y 100. | [Ver](./Bloque_03_Repetitivas/21_Numeros_1_al_100.cpp) |
 | 22 | Números pares | Mostrar pares comprendidos entre dos valores. | [Ver](./Bloque_03_Repetitivas/22_Numeros_pares.cpp) |
 | 23 | Tabla de multiplicar | Mostrar la tabla de multiplicar de un número. | [Ver](./Bloque_03_Repetitivas/23_Tabla_multiplicar.cpp) |
 | 24 | Suma acumulada | Suma de los primeros N números naturales. | [Ver](./Bloque_03_Repetitivas/24_Suma_acumulada.cpp) |
@@ -60,16 +60,17 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 | # | Ejercicio | Descripción | Código |
 | :---: | :--- | :--- | :---: |
-| 31 | Número primo |
-| 32 | Primos en un intervalo |
-| 33 | Cantidad de primos |
-| 34 | Primos gemelos |
-| 35 | Descomposición factorial |
-| 36 | Números perfectos |
-| 37 | Números amigos |
-| 38 | Máximo común divisor (Euclides) |
-| 39 | Mínimo común múltiplo |
-| 40 | Número de Armstrong |
+| 31 | Número primo | Determinar si un número ingresado es primo.
+| 32 | Primos en un intervalo | Mostrar todos los números primos entre dos valores.
+| 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N.
+| 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2.
+| 35 | Descomposición factorial | Descomponer un número en sus factores primos.
+| 36 | Números perfectos | Determinar si un número es perfecto, es decir, si la suma de sus divisores propios es igual al número.
+| 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios.
+| 38 | Máximo común divisor (Euclides) | Calcular el MCD de dos números utilizando el algoritmo de Euclides.
+| 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD.
+| 40 | Número de Armstrong | Determinar si un número es igual a la suma de sus dígitos elevados a la cantidad de dígitos que posee.
+
 
 ###  Bloque 5: Funciones y recursividad (41 - 50)
 * `41` a `43` - Funciones básicas (suma, paridad, primo)
