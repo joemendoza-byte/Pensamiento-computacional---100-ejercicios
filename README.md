@@ -71,6 +71,55 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 | 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD. | [Ver](./Bloque_04_Teoria_Numeros/39_minimo_comun_multiplo.cpp) |
 | 40 | Número de Armstrong | Determinar si un número es igual a la suma de sus dígitos elevados a la cantidad de dígitos. | [Ver](./Bloque_04_Teoria_Numeros/40_numero_armstrong.cpp) |
 
+### Bloque 5: Funciones y recursividad (41 - 50)
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 41 | Función de suma | Crear una función que reciba dos números y retorne su suma. | [Ver](./Bloque_05_Funciones_Recursividad/41_funcion_suma.cpp) |
+| 42 | Función de paridad | Crear una función que determine si un número es par o impar. | [Ver](./Bloque_05_Funciones_Recursividad/42_funcion_paridad.cpp) |
+| 43 | Función de número primo | Implementar una función que retorne verdadero si un número es primo. | [Ver](./Bloque_05_Funciones_Recursividad/43_funcion_numero_primo.cpp) |
+| 44 | Factorial recursivo | Calcular el factorial de un número utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/44_factorial_recursivo.cpp) |
+| 45 | Fibonacci recursivo | Calcular el término N de Fibonacci utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/45_fibonacci_recursivo.cpp) |
+| 46 | Suma recursiva | Calcular la suma de los primeros N números naturales mediante recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/46_suma_recursiva.cpp) |
+| 47 | Potencia recursiva | Calcular la potencia de un número utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/47_potencia_recursiva.cpp) |
+| 48 | Invertir una cadena | Invertir una cadena de caracteres utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/48_invertir_cadena.cpp) |
+| 49 | MCD recursivo | Implementar el algoritmo de Euclides utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/49_mcd_recursivo.cpp) |
+| 50 | Torres de Hanói | Resolver el problema de las Torres de Hanói para N discos utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/50_torres_hanoi.cpp) |
+
+---
+
+### Bloque 6: Arrays y arreglos unidimensionales (51 - 60)
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 51 | Registro de elementos | Leer N números enteros y almacenarlos en un arreglo. | [Ver](./Bloque_06_Arrays/51_registro_elementos.cpp) |
+| 52 | Suma de elementos | Calcular la suma de todos los elementos de un arreglo. | [Ver](./Bloque_06_Arrays/52_suma_elementos.cpp) |
+| 53 | Promedio del arreglo | Calcular el promedio de los valores almacenados. | [Ver](./Bloque_06_Arrays/53_promedio_arreglo.cpp) |
+| 54 | Mayor y menor | Encontrar el elemento mayor y menor de un arreglo. | [Ver](./Bloque_06_Arrays/54_mayor_menor.cpp) |
+| 55 | Contar positivos y negativos | Contar cuántos elementos son positivos, negativos y ceros. | [Ver](./Bloque_06_Arrays/55_contar_positivos_negativos.cpp) |
+| 56 | Invertir arreglo | Invertir los elementos de un arreglo sin utilizar otro arreglo auxiliar. | [Ver](./Bloque_06_Arrays/56_invertir_arreglo.cpp) |
+| 57 | Eliminar duplicados | Eliminar los elementos repetidos de un arreglo. | [Ver](./Bloque_06_Arrays/57_eliminar_duplicados.cpp) |
+| 58 | Frecuencia de elementos | Determinar cuántas veces aparece cada elemento del arreglo. | [Ver](./Bloque_06_Arrays/58_frecuencia_elementos.cpp) |
+| 59 | Rotación de elementos | Rotar los elementos de un arreglo K posiciones hacia la derecha. | [Ver](./Bloque_06_Arrays/59_rotacion_elementos.cpp) |
+| 60 | Unión de arreglos | Crear un tercer arreglo que contenga la unión de dos arreglos sin repetir elementos. | [Ver](./Bloque_06_Arrays/60_union_arreglos.cpp) |
+
+---
+
+### Bloque 7: Matrices y arreglos bidimensionales (61 - 70)
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 61 | Registro de matriz | Leer los valores de una matriz de M filas y N columnas. | [Ver](./Bloque_07_Matrices/61_registro_matriz.cpp) |
+| 62 | Suma de matrices | Sumar dos matrices de las mismas dimensiones. | [Ver](./Bloque_07_Matrices/62_suma_matrices.cpp) |
+| 63 | Resta de matrices | Restar dos matrices de las mismas dimensiones. | [Ver](./Bloque_07_Matrices/63_resta_matrices.cpp) |
+| 64 | Multiplicación por escalar | Multiplicar todos los elementos de una matriz por un número. | [Ver](./Bloque_07_Matrices/64_multiplicacion_escalar.cpp) |
+| 65 | Transpuesta | Calcular la matriz transpuesta. | [Ver](./Bloque_07_Matrices/65_transpuesta.cpp) |
+| 66 | Diagonal principal | Calcular la suma de los elementos de la diagonal principal de una matriz cuadrada. | [Ver](./Bloque_07_Matrices/66_diagonal_principal.cpp) |
+| 67 | Diagonal secundaria | Calcular la suma de los elementos de la diagonal secundaria. | [Ver](./Bloque_07_Matrices/67_diagonal_secundaria.cpp) |
+| 68 | Matriz identidad | Verificar si una matriz cuadrada es una matriz identidad. | [Ver](./Bloque_07_Matrices/68_matriz_identidad.cpp) |
+| 69 | Matriz simétrica | Determinar si una matriz es simétrica respecto a su diagonal principal. | [Ver](./Bloque_07_Matrices/69_matriz_simetrica.cpp) |
+| 70 | Multiplicación de matrices | Multiplicar dos matrices validando las dimensiones necesarias. | [Ver](./Bloque_07_Matrices/70_multiplicacion_matrices.cpp) |
+
 
 
 
