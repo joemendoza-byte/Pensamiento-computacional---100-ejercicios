@@ -57,16 +57,19 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 ##  Nivel Intermedio
 
 ###  Bloque 4: Números primos y teoría de números (31 - 40)
-* `31` - Número primo
-* `32` - Primos en un intervalo
-* `33` - Cantidad de primos
-* `34` - Primos gemelos
-* `35` - Descomposición factorial
-* `36` - Números perfectos
-* `37` - Números amigos
-* `38` - Máximo común divisor (Euclides)
-* `39` - Mínimo común múltiplo
-* `40` - Número de Armstrong
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 31 | Número primo |
+| 32 | Primos en un intervalo |
+| 33 | Cantidad de primos |
+| 34 | Primos gemelos |
+| 35 | Descomposición factorial |
+| 36 | Números perfectos |
+| 37 | Números amigos |
+| 38 | Máximo común divisor (Euclides) |
+| 39 | Mínimo común múltiplo |
+| 40 | Número de Armstrong |
 
 ###  Bloque 5: Funciones y recursividad (41 - 50)
 * `41` a `43` - Funciones básicas (suma, paridad, primo)
