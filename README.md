@@ -60,16 +60,16 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 | # | Ejercicio | Descripción | Código |
 | :---: | :--- | :--- | :---: |
-| 31 | Número primo | Determinar si un número ingresado es primo.
-| 32 | Primos en un intervalo | Mostrar todos los números primos entre dos valores.
-| 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N.
-| 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2.
-| 35 | Descomposición factorial | Descomponer un número en sus factores primos.
-| 36 | Números perfectos | Determinar si un número es perfecto
-| 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios.
-| 38 | Máximo común divisor (Euclides) | Calcular el MCD de dos números utilizando el algoritmo de Euclides.
-| 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD.
-| 40 | Número de Armstrong | Determinar si un ´numero es un número de Armstrong (narcisista)
+| 31 | Número primo | Determinar si un número ingresado es primo. | [Ver](./Bloque_04_Algoritmos/31_numero_primo.cpp) |
+| 32 | Primos en un intervalo | Mostrar todos los números primos entre dos valores. | [Ver](./Bloque_04_Algoritmos/32_numero_primo.cpp) |
+| 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N. | [Ver](./Bloque_04_Algoritmos/33_numero_primo.cpp) |
+| 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2. | [Ver](./Bloque_04_Algoritmos/34_numero_primo.cpp) |
+| 35 | Descomposición factorial | Descomponer un número en sus factores primos. | [Ver](./Bloque_04_Algoritmos/35_numero_primo.cpp) |
+| 36 | Números perfectos | Determinar si un número es perfecto |  [Ver](./Bloque_04_Algoritmos/36_numero_primo.cpp) |
+| 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios. | [Ver](./Bloque_04_Algoritmos/37_numero_primo.cpp) |
+| 38 | Máximo común divisor (Euclides) | Calcular el MCD de dos números utilizando el algoritmo de Euclides. | [Ver](./Bloque_04_Algoritmos/38_numero_primo.cpp) |
+| 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD. | [Ver](./Bloque_04_Algoritmos/39_numero_primo.cpp) |
+| 40 | Número de Armstrong | Determinar si un ´numero es un número de Armstrong (narcisista) | [Ver](./Bloque_04_Algoritmos/40_numero_primo.cpp) |
 
 
 ###  Bloque 5: Funciones y recursividad (41 - 50)
