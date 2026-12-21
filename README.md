@@ -65,11 +65,11 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 | 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N.
 | 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2.
 | 35 | Descomposición factorial | Descomponer un número en sus factores primos.
-| 36 | Números perfectos | Determinar si un número es perfecto, es decir, si la suma de sus divisores propios es igual al número.
+| 36 | Números perfectos | Determinar si un número es perfecto
 | 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios.
 | 38 | Máximo común divisor (Euclides) | Calcular el MCD de dos números utilizando el algoritmo de Euclides.
 | 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD.
-| 40 | Número de Armstrong | Determinar si un número es igual a la suma de sus dígitos elevados a la cantidad de dígitos que posee.
+| 40 | Número de Armstrong | Determinar si un ´numero es un número de Armstrong (narcisista)
 
 
 ###  Bloque 5: Funciones y recursividad (41 - 50)
