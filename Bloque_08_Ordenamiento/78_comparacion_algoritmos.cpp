@@ -20,7 +20,7 @@ int main(){
             }
         }
     }
-    cout<<"bubble="<<comp<<endl;
+    cout<<"bubble sort="<<comp<<endl;
     for(int i=0;i<n;i++){
         arr[i]=original[i];
     }
@@ -35,7 +35,7 @@ int main(){
             }
         }
     }
-    cout<<"selection="<<comp<<endl;
+    cout<<"selection sort="<<comp<<endl;
     for(int i=0;i<n;i++){
         arr[i]=original[i];
     }
@@ -50,6 +50,6 @@ int main(){
         }
         arr[j+1]=aux;
     }
-    cout<<"insertion="<<comp;
+    cout<<"insertion sort="<<comp;
     return 0;
 }
