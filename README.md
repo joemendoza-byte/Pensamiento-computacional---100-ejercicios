@@ -73,20 +73,6 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 
 
-### 📂 Bloque 4: Números primos y teoría de números (31 - 40)
-
-| # | Ejercicio | Descripción | Código |
-| :---: | :--- | :--- | :---: |
-| 31 | Número primo | Determinar si un número ingresado es primo. | [Ver](./Bloque_04_Teoria_Numeros/31_numero_primo.cpp) |
-| 32 | Primos en un intervalo | Mostrar todos los números primos entre dos valores. | [Ver](./Bloque_04_Teoria_Numeros/32_primos_intervalo.cpp) |
-| 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N. | [Ver](./Bloque_04_Teoria_Numeros/33_cantidad_primos.cpp) |
-| 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2. | [Ver](./Bloque_04_Teoria_Numeros/34_primos_gemelos.cpp) |
-| 35 | Descomposición factorial | Descomponer un número en sus factores primos. | [Ver](./Bloque_04_Teoria_Numeros/35_descomposicion_factorial.cpp) |
-| 36 | Números perfectos | Determinar si un número es perfecto (suma de divisores propios igual al número). | [Ver](./Bloque_04_Teoria_Numeros/36_numeros_perfectos.cpp) |
-| 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios. | [Ver](./Bloque_04_Teoria_Numeros/37_numeros_amigos.cpp) |
-| 38 | Máximo común divisor | Calcular el MCD de dos números utilizando el algoritmo de Euclides. | [Ver](./Bloque_04_Teoria_Numeros/38_maximo_comun_divisor.cpp) |
-| 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD. | [Ver](./Bloque_04_Teoria_Numeros/39_minimo_comun_multiplo.cpp) |
-| 40 | Número de Armstrong | Determinar si un número es igual a la suma de sus dígitos elevados a la cantidad de dígitos. | [Ver](./Bloque_04_Teoria_Numeros/40_numero_armstrong.cpp) |
 
 ---
 
