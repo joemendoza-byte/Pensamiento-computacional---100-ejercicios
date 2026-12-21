@@ -86,7 +86,6 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 | 49 | MCD recursivo | Implementar el algoritmo de Euclides utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/49_mcd_recursivo.cpp) |
 | 50 | Torres de Hanói | Resolver el problema de las Torres de Hanói para N discos utilizando recursividad. | [Ver](./Bloque_05_Funciones_Recursividad/50_torres_hanoi.cpp) |
 
----
 
 ### Bloque 6: Arrays y arreglos unidimensionales (51 - 60)
 
@@ -103,7 +102,6 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 | 59 | Rotación de elementos | Rotar los elementos de un arreglo K posiciones hacia la derecha. | [Ver](./Bloque_06_Arrays/59_rotacion_elementos.cpp) |
 | 60 | Unión de arreglos | Crear un tercer arreglo que contenga la unión de dos arreglos sin repetir elementos. | [Ver](./Bloque_06_Arrays/60_union_arreglos.cpp) |
 
----
 
 ### Bloque 7: Matrices y arreglos bidimensionales (61 - 70)
 
@@ -119,8 +117,6 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 | 68 | Matriz identidad | Verificar si una matriz cuadrada es una matriz identidad. | [Ver](./Bloque_07_Matrices/68_matriz_identidad.cpp) |
 | 69 | Matriz simétrica | Determinar si una matriz es simétrica respecto a su diagonal principal. | [Ver](./Bloque_07_Matrices/69_matriz_simetrica.cpp) |
 | 70 | Multiplicación de matrices | Multiplicar dos matrices validando las dimensiones necesarias. | [Ver](./Bloque_07_Matrices/70_multiplicacion_matrices.cpp) |
-
-
 
 
 ---
