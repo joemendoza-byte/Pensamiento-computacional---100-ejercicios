@@ -60,42 +60,84 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 
 | # | Ejercicio | Descripción | Código |
 | :---: | :--- | :--- | :---: |
-| 31 | Número primo | Determinar si un número ingresado es primo. | [Ver](./Bloque_04_Algoritmos/31_numero_primo.cpp) |
-| 32 | Primos en un intervalo | Mostrar todos los números primos entre dos valores. | [Ver](./Bloque_04_Algoritmos/32_numero_primo.cpp) |
-| 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N. | [Ver](./Bloque_04_Algoritmos/33_numero_primo.cpp) |
-| 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2. | [Ver](./Bloque_04_Algoritmos/34_numero_primo.cpp) |
-| 35 | Descomposición factorial | Descomponer un número en sus factores primos. | [Ver](./Bloque_04_Algoritmos/35_numero_primo.cpp) |
-| 36 | Números perfectos | Determinar si un número es perfecto |  [Ver](./Bloque_04_Algoritmos/36_numero_primo.cpp) |
-| 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios. | [Ver](./Bloque_04_Algoritmos/37_numero_primo.cpp) |
-| 38 | Máximo común divisor (Euclides) | Calcular el MCD de dos números utilizando el algoritmo de Euclides. | [Ver](./Bloque_04_Algoritmos/38_numero_primo.cpp) |
-| 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD. | [Ver](./Bloque_04_Algoritmos/39_numero_primo.cpp) |
-| 40 | Número de Armstrong | Determinar si un ´numero es un número de Armstrong (narcisista) | [Ver](./Bloque_04_Algoritmos/40_numero_primo.cpp) |
+| 31 | Número primo | Determinar si un número ingresado es primo. | [Ver](./Bloque_04_Teoria_Numeros/31_numero_primo.cpp) |
+| 32 | Primos en un intervalo | Mostrar todos los números primos entre dos valores. | [Ver](./Bloque_04_Teoria_Numeros/32_primos_intervalo.cpp) |
+| 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N. | [Ver](./Bloque_04_Teoria_Numeros/33_cantidad_primos.cpp) |
+| 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2. | [Ver](./Bloque_04_Teoria_Numeros/34_primos_gemelos.cpp) |
+| 35 | Descomposición factorial | Descomponer un número en sus factores primos. | [Ver](./Bloque_04_Teoria_Numeros/35_descomposicion_factorial.cpp) |
+| 36 | Números perfectos | Determinar si un número es perfecto (suma de divisores propios igual al número). | [Ver](./Bloque_04_Teoria_Numeros/36_numeros_perfectos.cpp) |
+| 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios. | [Ver](./Bloque_04_Teoria_Numeros/37_numeros_amigos.cpp) |
+| 38 | Máximo común divisor | Calcular el MCD de dos números utilizando el algoritmo de Euclides. | [Ver](./Bloque_04_Teoria_Numeros/38_maximo_comun_divisor.cpp) |
+| 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD. | [Ver](./Bloque_04_Teoria_Numeros/39_minimo_comun_multiplo.cpp) |
+| 40 | Número de Armstrong | Determinar si un número es igual a la suma de sus dígitos elevados a la cantidad de dígitos. | [Ver](./Bloque_04_Teoria_Numeros/40_numero_armstrong.cpp) |
 
 
-###  Bloque 5: Funciones y recursividad (41 - 50)
-* `41` a `43` - Funciones básicas (suma, paridad, primo)
-* `44` a `50` - Recursividad (factorial, Fibonacci, suma, potencia, invertir cadena, MCD y Torres de Hanói)
 
-###  Bloque 6: Arrays y arreglos unidimensionales (51 - 60)
-* `51` a `55` - Registro, suma, promedio, mayor/menor y conteo de signos
-* `56` a `60` - Invertir sin auxiliar, eliminar duplicados, frecuencia, rotación y unión
+### 📂 Bloque 4: Números primos y teoría de números (31 - 40)
 
-###  Bloque 7: Matrices y arreglos bidimensionales (61 - 70)
-* `61` a `65` - Registro, suma, resta, multiplicación por escalar y transpuesta
-* `66` a `70` - Diagonal principal, secundaria, matriz identidad, simétrica y multiplicación de matrices
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 31 | Número primo | Determinar si un número ingresado es primo. | [Ver](./Bloque_04_Teoria_Numeros/31_numero_primo.cpp) |
+| 32 | Primos en un intervalo | Mostrar todos los números primos entre dos valores. | [Ver](./Bloque_04_Teoria_Numeros/32_primos_intervalo.cpp) |
+| 33 | Cantidad de primos | Contar cuántos números primos existen entre 1 y N. | [Ver](./Bloque_04_Teoria_Numeros/33_cantidad_primos.cpp) |
+| 34 | Primos gemelos | Encontrar parejas de números primos cuya diferencia sea 2. | [Ver](./Bloque_04_Teoria_Numeros/34_primos_gemelos.cpp) |
+| 35 | Descomposición factorial | Descomponer un número en sus factores primos. | [Ver](./Bloque_04_Teoria_Numeros/35_descomposicion_factorial.cpp) |
+| 36 | Números perfectos | Determinar si un número es perfecto (suma de divisores propios igual al número). | [Ver](./Bloque_04_Teoria_Numeros/36_numeros_perfectos.cpp) |
+| 37 | Números amigos | Determinar si dos números son amigos mediante la suma de sus divisores propios. | [Ver](./Bloque_04_Teoria_Numeros/37_numeros_amigos.cpp) |
+| 38 | Máximo común divisor | Calcular el MCD de dos números utilizando el algoritmo de Euclides. | [Ver](./Bloque_04_Teoria_Numeros/38_maximo_comun_divisor.cpp) |
+| 39 | Mínimo común múltiplo | Calcular el MCM de dos números utilizando el MCD. | [Ver](./Bloque_04_Teoria_Numeros/39_minimo_comun_multiplo.cpp) |
+| 40 | Número de Armstrong | Determinar si un número es igual a la suma de sus dígitos elevados a la cantidad de dígitos. | [Ver](./Bloque_04_Teoria_Numeros/40_numero_armstrong.cpp) |
 
 ---
 
 ##  Nivel Avanzado
 
-###  Bloque 8: Métodos de ordenamiento (71 - 80)
-* `71` a `77` - Bubble Sort (asc/desc), Selection, Insertion, Shell, Merge y Quick Sort
-* `78` a `80` - Comparación de algoritmos, ordenamiento de registros y Top 10
+### Bloque 8: Métodos de ordenamiento (71 - 80)
 
-###  Bloque 9: Métodos de búsqueda (81 - 90)
-* `81` a `86` - Búsqueda secuencial, binaria (iterativa/recursiva), primera y última aparición
-* `87` a `90` - Inserción ordenada, búsqueda en matrices y sistema de estudiantes
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 71 | Bubble Sort | Implementar el método burbuja para ordenar un arreglo ascendentemente. | [Ver](./Bloque_08_Ordenamiento/71_bubble_sort.cpp) |
+| 72 | Bubble Sort descendente | Modificar el algoritmo burbuja para ordenar de forma descendente. | [Ver](./Bloque_08_Ordenamiento/72_bubble_sort_descendente.cpp) |
+| 73 | Selection Sort | Implementar el método de selección para ordenar un arreglo. | [Ver](./Bloque_08_Ordenamiento/73_selection_sort.cpp) |
+| 74 | Insertion Sort | Implementar el método de inserción para ordenar un arreglo. | [Ver](./Bloque_08_Ordenamiento/74_insertion_sort.cpp) |
+| 75 | Shell Sort | Implementar el algoritmo Shell Sort. | [Ver](./Bloque_08_Ordenamiento/75_shell_sort.cpp) |
+| 76 | Merge Sort | Implementar el algoritmo Merge Sort utilizando la técnica divide y vencerás. | [Ver](./Bloque_08_Ordenamiento/76_merge_sort.cpp) |
+| 77 | Quick Sort | Implementar Quick Sort utilizando un pivote. | [Ver](./Bloque_08_Ordenamiento/77_quick_sort.cpp) |
+| 78 | Comparación de algoritmos | Ordenar el mismo arreglo utilizando Bubble Sort, Selection Sort e Insertion Sort y comparar el número de comparaciones. | [Ver](./Bloque_08_Ordenamiento/78_comparacion_algoritmos.cpp) |
+| 79 | Ordenamiento de registros | Ordenar una lista de estudiantes por apellido, nota y código. | [Ver](./Bloque_08_Ordenamiento/79_ordenamiento_registros.cpp) |
+| 80 | Top 10 | Ordenar las calificaciones de N estudiantes y mostrar las diez mejores. | [Ver](./Bloque_08_Ordenamiento/80_top_10.cpp) |
 
-###  Bloque 10: Punteros y gestión de memoria (91 - 100)
-* `91` a `95` - Direcciones de memoria, paso por referencia, intercambio y aritmética de punteros
-* `96` a `100` - Memoria dinámica (`new`/`delete[]`), redimensionamiento, matriz dinámica, lista enlazada y gestión de estudiantes
+---
+
+### Bloque 9: Métodos de búsqueda (81 - 90)
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 81 | Búsqueda secuencial | Buscar un número dentro de un arreglo utilizando búsqueda lineal. | [Ver](./Bloque_09_Busqueda/81_busqueda_secuencial.cpp) |
+| 82 | Búsqueda secuencial múltiple | Encontrar todas las posiciones donde aparece un valor determinado. | [Ver](./Bloque_09_Busqueda/82_busqueda_secuencial_multiple.cpp) |
+| 83 | Búsqueda binaria | Implementar búsqueda binaria sobre un arreglo ordenado. | [Ver](./Bloque_09_Busqueda/83_busqueda_binaria.cpp) |
+| 84 | Búsqueda binaria recursiva | Resolver la búsqueda binaria mediante recursividad. | [Ver](./Bloque_09_Busqueda/84_busqueda_binaria_recursiva.cpp) |
+| 85 | Primera aparición | Encontrar la primera posición de un elemento repetido utilizando búsqueda binaria. | [Ver](./Bloque_09_Busqueda/85_primera_aparicion.cpp) |
+| 86 | Última aparición | Encontrar la última posición de un elemento repetido utilizando búsqueda binaria. | [Ver](./Bloque_09_Busqueda/86_ultima_aparicion.cpp) |
+| 87 | Insertar ordenadamente | Insertar un nuevo elemento en un arreglo manteniendo el orden ascendente. | [Ver](./Bloque_09_Busqueda/87_insertar_ordenadamente.cpp) |
+| 88 | Buscar en matriz | Buscar un valor dentro de una matriz e indicar su posición. | [Ver](./Bloque_09_Busqueda/88_buscar_en_matriz.cpp) |
+| 89 | Búsqueda en matriz ordenada | Buscar un elemento en una matriz ordenada por filas y columnas. | [Ver](./Bloque_09_Busqueda/89_busqueda_matriz_ordenada.cpp) |
+| 90 | Sistema de búsqueda de estudiantes | Crear un sistema que permita buscar estudiantes por código, nombre o nota. | [Ver](./Bloque_09_Busqueda/90_sistema_busqueda_estudiantes.cpp) |
+
+---
+
+### Bloque 10: Punteros y gestión de memoria (91 - 100)
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 91 | Dirección de memoria | Declarar una variable entera y mostrar su valor y dirección de memoria utilizando un puntero. | [Ver](./Bloque_10_Punteros_Memoria/91_direccion_memoria.cpp) |
+| 92 | Modificar mediante punteros | Crear una función que reciba un puntero y modifique el valor de una variable. | [Ver](./Bloque_10_Punteros_Memoria/92_modificar_mediante_punteros.cpp) |
+| 93 | Intercambio con punteros | Intercambiar dos números utilizando punteros. | [Ver](./Bloque_10_Punteros_Memoria/93_intercambio_con_punteros.cpp) |
+| 94 | Recorrido de arreglo | Recorrer un arreglo utilizando aritmética de punteros sin utilizar índices. | [Ver](./Bloque_10_Punteros_Memoria/94_recorrido_arreglo.cpp) |
+| 95 | Suma mediante punteros | Calcular la suma de los elementos de un arreglo utilizando punteros. | [Ver](./Bloque_10_Punteros_Memoria/95_suma_mediante_punteros.cpp) |
+| 96 | Memoria dinámica | Crear un arreglo dinámico utilizando `new` y liberar su memoria con `delete[]`. | [Ver](./Bloque_10_Punteros_Memoria/96_memoria_dinamica.cpp) |
+| 97 | Redimensionamiento dinámico | Crear un arreglo dinámico y permitir aumentar su capacidad conservando los elementos anteriores. | [Ver](./Bloque_10_Punteros_Memoria/97_redimensionamiento_dinamico.cpp) |
+| 98 | Matriz dinámica | Crear una matriz utilizando asignación dinámica de memoria. | [Ver](./Bloque_10_Punteros_Memoria/98_matriz_dinamica.cpp) |
+| 99 | Lista enlazada simple | Implementar una lista enlazada que permita insertar, eliminar y recorrer nodos. | [Ver](./Bloque_10_Punteros_Memoria/99_lista_enlazada_simple.cpp) |
+| 100 | Gestión dinámica de estudiantes | Crear un sistema que registre estudiantes utilizando memoria dinámica, estructuras y punteros. | [Ver](./Bloque_10_Punteros_Memoria/100_gestion_dinamica_estudiantes.cpp) |
+
