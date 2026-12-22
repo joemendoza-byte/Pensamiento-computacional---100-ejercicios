@@ -1,6 +1,6 @@
-# Pensamiento-computacional: 100-ejercicios en C++
+# Pensamiento-computacional: 100 ejercicios en C++
 
-Colección de 100 ejercicios para desarrollar la lógica y pensamiento computacional organizados según dificultad y temática.
+Colección de 100 ejercicios para desarrollar la lógica y pensamiento computacional organizados según su dificultad y temática.
 
 ---
 
