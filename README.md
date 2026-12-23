@@ -182,9 +182,11 @@ Colección de 100 ejercicios y algunos ejercicios de P.O.O. para desarrollar la 
 | 103 | Clase persona | Sobrecargar los operadores `+`, `-` y `==` en relación a la edad (años, meses, días) de la persona. | [Ver](./Bloque_11_Sobrecarga_Operadores/103_clase_persona.cpp) |
 
 
-### Bloque 12: Manejo de excepciones en C++ (104 - 105)
+### Bloque 12: Manejo de excepciones en C++ (104 - 107)
 
 | # | Ejercicio | Descripción | Código |
 | :---: | :--- | :--- | :---: |
-| 104 | Acceso a un vector | Crear un vector de cinco elementos, solicitar una posición entre 0 y 4, lanzar una excepción si está fuera de rango y capturar el error. | [Ver](./Bloque_12_Manejo_Excepciones/104_acceso_vector.cpp) |
-| 105 | Calculadora básica | Implementar suma, resta, multiplicación y división usando excepciones para operaciones inválidas y división entre cero. | [Ver](./Bloque_12_Manejo_Excepciones/105_calculadora_basica.cpp) |
+| 104 | División de números | Solicitar dos números y realizar su división utilizando `try`, lanzando una excepción con `throw` si el divisor es cero y capturándola con `catch`. | [Ver](./Bloque_12_Manejo_Excepciones/104_division_numeros.cpp) |
+| 105 | Validación de edad | Solicitar la edad de una persona, lanzar una excepción si el valor ingresado es negativo y capturarla mostrando un mensaje apropiado. | [Ver](./Bloque_12_Manejo_Excepciones/105_validacion_edad.cpp) |
+| 106 | Acceso a un vector | Crear un vector de cinco elementos, solicitar una posición entre 0 y 4, lanzar una excepción si está fuera de rango y capturar el error. | [Ver](./Bloque_12_Manejo_Excepciones/106_acceso_vector.cpp) |
+| 107 | Calculadora básica | Implementar suma, resta, multiplicación y división usando excepciones para operaciones inválidas y división entre cero. | [Ver](./Bloque_12_Manejo_Excepciones/107_calculadora_basica.cpp) |
