@@ -1,6 +1,6 @@
-# Pensamiento-computacional: 100 ejercicios en C++
+# Colección de ejercicios en C++
 
-Colección de 100 ejercicios para desarrollar la lógica y pensamiento computacional organizados según su dificultad y temática.
+Colección de 100 ejercicios y algunos ejercicios de P.O.O. para desarrollar la lógica y pensamiento computacional organizados según su dificultad y temática.
 
 ---
 
@@ -172,3 +172,19 @@ Colección de 100 ejercicios para desarrollar la lógica y pensamiento computaci
 | 99 | Lista enlazada simple | Implementar una lista enlazada que permita insertar, eliminar y recorrer nodos. | [Ver](./Bloque_10_Punteros_Memoria/99_lista_enlazada_simple.cpp) |
 | 100 | Gestión dinámica de estudiantes | Crear un sistema que registre estudiantes utilizando memoria dinámica, estructuras y punteros. | [Ver](./Bloque_10_Punteros_Memoria/100_gestion_dinamica_estudiantes.cpp) |
 
+
+### Bloque 11: Sobrecarga de operadores (101 - 103)
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 101 | Clase Fraccion | Sobrecargar `+`, `-` y `/`. Mostrar cada resultado como numerador/denominador y validar que el denominador no sea cero. | [Ver](./Bloque_11_Sobrecarga_Operadores/101_clase_fraccion.cpp) |
+| 102 | Comparación de fracciones | Sobrecargar `==` y `<` para comparar fracciones equivalentes y determinar cuál representa un valor menor. | [Ver](./Bloque_11_Sobrecarga_Operadores/102_comparacion_fracciones.cpp) |
+| 103 | Clase persona | Sobrecargar los operadores `+`, `-` y `==` en relación a la edad (años, meses, días) de la persona. | [Ver](./Bloque_11_Sobrecarga_Operadores/103_clase_persona.cpp) |
+
+
+### Bloque 12: Manejo de excepciones en C++ (104 - 105)
+
+| # | Ejercicio | Descripción | Código |
+| :---: | :--- | :--- | :---: |
+| 104 | Acceso a un vector | Crear un vector de cinco elementos, solicitar una posición entre 0 y 4, lanzar una excepción si está fuera de rango y capturar el error. | [Ver](./Bloque_12_Manejo_Excepciones/104_acceso_vector.cpp) |
+| 105 | Calculadora básica | Implementar suma, resta, multiplicación y división usando excepciones para operaciones inválidas y división entre cero. | [Ver](./Bloque_12_Manejo_Excepciones/105_calculadora_basica.cpp) |
